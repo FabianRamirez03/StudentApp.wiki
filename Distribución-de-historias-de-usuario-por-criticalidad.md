@@ -1,0 +1,1 @@
+![criticalidad](https://user-images.githubusercontent.com/38987714/48985750-e1fb3280-f0d0-11e8-8ab6-e4660c477c09.PNG)
